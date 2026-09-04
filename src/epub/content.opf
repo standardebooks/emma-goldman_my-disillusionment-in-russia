@@ -30,8 +30,8 @@
 		<meta property="schema:accessibilitySummary">This publication conforms to WCAG 2.2 Level AA.</meta>
 		<dc:title id="title">My Disillusionment in Russia</dc:title>
 		<meta property="file-as" refines="#title">My Disillusionment in Russia</meta>
-		<dc:subject id="subject-1">Communism -- Soviet Union</dc:subject>
-		<dc:subject id="subject-2">Soviet Union -- History -- Revolution, 1917-1921 -- Personal narratives, American</dc:subject>
+		<dc:subject id="subject-1">Communism--Soviet Union</dc:subject>
+		<dc:subject id="subject-2">Soviet Union--History--Revolution, 1917-1921--Personal narratives, American</dc:subject>
 		<dc:subject id="subject-3">Goldman, Emma, 1869-1940</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85029128</meta>
